@@ -2,10 +2,8 @@
 title: New Beginning
 description: My expectations and after math of shifting to Singapore
 date: 2026-12-28
-tags: [meta]
+tags: [personal-feelings]
 ---
-
-# New Beginning
 
 I recently moved to Singapore, and I was incredibly excited when I first heard that I would be going there for a client's project.
 
