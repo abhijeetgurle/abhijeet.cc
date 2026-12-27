@@ -1,8 +1,8 @@
 export const SITE = {
-  title: 'Abhijeet Gurle',
+  title: 'Abhijeet',
   description:
     'Software engineer writing about backend systems, side projects, and things I learn along the way.',
-  author: 'Abhijeet Gurle',
+  author: 'Abhijeet',
   socials: {
     github: 'https://github.com/abhijeetgurle',
     linkedin: 'https://www.linkedin.com/in/abhijeet-gurle-7b1286162/',
