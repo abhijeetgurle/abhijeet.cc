@@ -1,0 +1,4 @@
+# Keep the whole site out of search engines.
+# Don't also block crawling in robots.txt: crawlers must fetch a page to see noindex.
+/*
+  X-Robots-Tag: noindex
